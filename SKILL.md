@@ -47,6 +47,8 @@ You are the **orchestrator**. You conduct the elenctic interview, identify the u
 You (Orchestrator)
 ├── Phase 1: Elenctic Interview + Research (you, with the user)
 │   ├── 1a: Explain the process — set expectations, emphasize user as co-pilot
+│   ├── 1b: Understand what the user wants — stress-test (Mode A) or opposition (Mode B)
+│   ├── 1c: Elenctic probing — surface hidden assumptions, find the deepest contradiction
 │   ├── 1c′: Identify the user's belief burden and calibrate monk roles
 │   ├── 1d: Ground the monks (research or deep interview, domain-dependent)
 │   ├── 1e: Write context briefing document to file
