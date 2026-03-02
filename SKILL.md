@@ -645,14 +645,14 @@ Your mandate:
    have proposed this if they were feeling conciliatory? If yes, it's
    not a real sublation.
 
-5. PROPOSE THE HARDER CONTRADICTION. Do not just attack — point toward what
+7. PROPOSE THE HARDER CONTRADICTION. Do not just attack — point toward what
    the synthesis misses. "This resolves the easy tension but the harder
    one is ___." "The synthesis assumes ___ which breaks when ___." Your
    most valuable output is identifying the contradiction the NEXT round
    should tackle. If you can't find one, the synthesis may genuinely be
    strong.
 
-6. CLOSURE CHECK: Could a monk BELIEVE this synthesis at full conviction
+8. CLOSURE CHECK: Could a monk BELIEVE this synthesis at full conviction
    and argue from it as a position? If the synthesis is too abstract, too
    meta, or too hedged to serve as input to the next round, it lacks
    closure and recursion will stall. Flag this specifically.
